@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Agenda logo">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="28%" r="76%">
+      <stop offset="0%" stop-color="#11101a"/>
+      <stop offset="58%" stop-color="#05040a"/>
+      <stop offset="100%" stop-color="#000000"/>
+    </radialGradient>
+    <linearGradient id="purple" x1="112" y1="420" x2="390" y2="92" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#651fff"/>
+      <stop offset="48%" stop-color="#b445ff"/>
+      <stop offset="100%" stop-color="#d86cff"/>
+    </linearGradient>
+    <linearGradient id="check" x1="226" y1="314" x2="417" y2="215" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#6d28ff"/>
+      <stop offset="45%" stop-color="#b735ff"/>
+      <stop offset="100%" stop-color="#f28cff"/>
+    </linearGradient>
+    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="8" result="blur"/>
+      <feColorMatrix in="blur" type="matrix" values="0 0 0 0 0.52 0 0 0 0 0.12 0 0 0 0 1 0 0 0 0.75 0"/>
+      <feMerge>
+        <feMergeNode/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  <rect width="512" height="512" rx="108" fill="url(#bg)"/>
+  <rect x="14" y="14" width="484" height="484" rx="104" fill="none" stroke="#25212e" stroke-width="3"/>
+  <path d="M423 301c-19 73-85 127-164 127-94 0-170-76-170-170S165 88 259 88c53 0 101 24 132 62" fill="none" stroke="url(#purple)" stroke-width="18" stroke-linecap="round" opacity=".72"/>
+  <path filter="url(#glow)" d="M124 381 230 151c10-22 31-36 55-36 24 0 45 14 55 36l78 230c4 12-5 24-18 24h-34c-16 0-30-10-35-25l-58-173c-4-12-20-13-25-1L171 377c-7 17-23 28-41 28h-21c-13 0-22-13-17-24Z" fill="url(#purple)"/>
+  <path filter="url(#glow)" d="M230 286c22-25 47-23 68 1l31 35c7 8 20 8 28 1l79-80c8-8 20-9 29-2l15 13-131 145c-12 13-32 13-44 0l-87-97 12-16Z" fill="url(#check)"/>
+  <g stroke="url(#purple)" stroke-width="16" stroke-linecap="round" filter="url(#glow)">
+    <path d="M366 108v28"/>
+    <path d="M411 132l-24 24"/>
+    <path d="M428 191l-29 7"/>
+  </g>
+</svg>
